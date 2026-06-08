@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--link for icons-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!--swiper css-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <link rel="stylesheet" href="1.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header>
+    <nav class="navbar section-content">
+       <a href="#" class="logo-container" style="display: flex; align-items: center; text-decoration: none;">
+            <!-- Siguraduhing may "milkyway-logo.png" kayo sa images folder -->
+            <img src="images/logo.jpg" alt="Milky Way Cafe Logo" style="height: 50px; width: auto; object-fit: contain;">
+        </a>
+        <ul class="nav-menu">
+            <button id="menu-close-button" class="fas fa-times" aria-label="Close menu"></button>
+
+            <li class="nav-item">
+                <a href="#" class="nav-link">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="#about" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+                <a href="#menu" class="nav-link">Cafe Ala Carte</a>
+            </li>
+              <li class="nav-item">
+                <a href="#testimonials" class="nav-link">review</a>
+            </li>
+           
+        
+            <li class="nav-item">
+                <a href="#function-rooms" class="nav-link">Function Rooms</a>
+            </li>
+            <li class="nav-item">
+                <a href="#contact" class="nav-link">Location</a>
+            </li>
+            <li class="nav-item">
+                <a href="#cart" class="nav-link">Take Away</a>
+            </li>
+        </ul>
+
+        <button id="menu-open-button" class="fas fa-bars" aria-label="Open menu"></button>
+    </nav>
+</header>
+
+    <main>
+        <!--Hero section-->
+        <section class="hero-section">
+            <div class="section-content">
+                <div class="hero-details">
+                 <h1 class="animate-on-scroll" style="font-size: 3.5rem; color: var(--primary-color); margin-bottom: 15px; font-weight: bold; font-family: 'Playball', cursive;">Taste the Legacy</h1>
+
+<h3 class="animate-on-scroll delay-100" style="font-size: 1.2rem; color: var(--dark-color); margin-bottom: 15px; font-weight: 600;">Authentic Kapampangan Comfort Food</h3>a
+<p style="color: var(--meduim-gray-color); margin-bottom: 30px; line-height: 1.6; max-width: 400px;">
+    Serving Makati's favorite heirloom recipes and our award-winning Milky Way Halo-Halo since 1962.
+</p>
+                  <div style="display: flex; gap: 15px; flex-wrap: wrap;">
+    
+    <a href="#menu" style="padding: 12px 35px; background: var(--secondary-color); color: var(--white-color); text-decoration: none; border-radius: 25px; font-weight: bold; transition: 0.3s; box-shadow: 0 4px 15px rgba(156, 39, 176, 0.4);">
+        View Menu
+    </a>
+    
+    <a href="#function-rooms" style="padding: 12px 35px; background: transparent; color: var(--secondary-color); border: 2px solid var(--secondary-color); text-decoration: none; border-radius: 25px; font-weight: bold; transition: 0.3s;">
+        Book an Event
+    </a>
+
+</div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="images/coffee-hero-section.png" alt="Hero"
+                    class="hero-image">
+                </div>
+            </div>
+        </section>
+
+        <!--about-->
+        <section class="about-section" id="about">
+            <div class="section-content">
+                <div class="about-image-wrapper">
+                    <img src="images/Screenshot 2026-05-30 124013.png" alt="About" class="about-image">
+                </div>
+                <div class="about-details">
+                    <h2 class="section-title">About Us</h2>
+                    <p class="text">Milky Way Café, established in 2002 by Chef J. Gamboa, combines a nostalgic atmosphere with modern comfort, featuring classic Filipino-inspired interiors designed by Architect Gary Coscolluela. The café offers a variety of affordable international and Filipino dishes, including favorites such as Kare-Kare, Crispy Hito, Baby Crispy Pata, Pancit Luglug, and Halo-Halo. It also showcases homemade preserves and native delicacies. In addition, the café provides private function rooms for 10 to 200 guests, along with free basement parking and elevator access for convenience.</p>
+                    <div class="social-link-list">
+                        <a href="#" class="social-link"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--menu-->
+        <section class="menu-section" id="menu">
+          <h2 class="section-title">Our Menu</h2>
+          <div class="section-content">
+            <div class="menu-filters" style="display: flex; justify-content: center; gap: 15px; margin-bottom: 40px; flex-wrap: wrap;">
+            <button class="filter-btn active" onclick="filterMenu('All')" style="padding: 8px 20px; border-radius: 20px; background: var(--secondary-color); color: white; font-weight: bold;">All</button>
+            <button class="filter-btn" onclick="filterMenu('Appetizer')" style="padding: 8px 20px; border-radius: 20px; background: white; color: var(--dark-color); border: 1px solid var(--meduim-gray-color);">Appetizers</button>
+            <button class="filter-btn" onclick="filterMenu('Main Course')" style="padding: 8px 20px; border-radius: 20px; background: white; color: var(--dark-color); border: 1px solid var(--meduim-gray-color);">Main Course</button>
+            <button class="filter-btn" onclick="filterMenu('Dessert')" style="padding: 8px 20px; border-radius: 20px; background: white; color: var(--dark-color); border: 1px solid var(--meduim-gray-color);">Desserts</button>
+            <button class="filter-btn" onclick="filterMenu('Beverage')" style="padding: 8px 20px; border-radius: 20px; background: white; color: var(--dark-color); border: 1px solid var(--meduim-gray-color);">Beverages</button>
+        </div>
+            <ul class="menu-list">
+                
+            </ul>
+          </div>
+        </section>
+
+        <section class="cart-section" id="cart" style="padding: 50px 0; background: var(--light-pink-color);">
+        <div class="section-content" style="max-width: 600px; background: var(--white-color); padding: 30px; border-radius: var(--border-raduis-m); box-shadow: 0 5px 15px rgba(0,0,0,0.05);">
+        <h2 class="section-title" style="padding: 10px 0 30px; font-size: var(--font-size-l);">Your Order Tray</h2>
+        
+        <div id="cart-items" style="min-height: 50px;">
+            <p style="text-align: center; color: var(--meduim-gray-color);">Your cart is empty.</p>
+        </div>
+        
+        <hr style="margin: 20px 0; border: 1px solid #eee;">
+        
+        <h3 id="cart-total" style="text-align: right; color: var(--dark-color);">Total: ₱0.00</h3>
+        <div style="text-align: right; margin-top: 20px;">
+            <button onclick="checkout()" class="submit-button" style="padding: 12px 30px; background: var(--secondary-color); color: white; font-weight: bold; border-radius: var(--border-raduis-m);">Proceed to Checkout</button>
+        </div>
+    </div>
+ </section>
+    <section class="banquet-section" id="banquet" style="padding: 80px 0; background: var(--white-color);">
+    <div class="section-content" style="display: flex; align-items: center; gap: 40px; flex-wrap: wrap;">
+        <div class="banquet-details" style="flex: 1; min-width: 300px;">
+            <h2 class="section-title" style="padding-bottom: 20px; text-align: left;">Banquet Hall Menu</h2>
+            <h3 style="color: var(--primary-color); font-size: var(--font-size-l); margin-bottom: 15px;">Celebrate Your Milestones With Us</h3>
+            <p class="text" style="line-height: 1.8; margin-bottom: 20px;">Ang aming sikat na Milky Way Banquet services ay perpekto para sa weddings, baptisms, corporate events, at family reunions. Pumili sa aming mga curated buffet packages na nagtatampok ng mga classic Kapampangan dishes at heritage recipes na paborito ng lahat.</p>
+            
+            <ul style="list-style-type: disc; margin-left: 20px; margin-bottom: 30px; line-height: 1.8; color: var(--dark-color);">
+                <li>Customizable Buffet & Plated Menus</li>
+                <li>Premium Setup & Styling</li>
+                <li>Dedicated Event Coordinators</li>
+            </ul>
+            
+            <a href="#contact" class="submit-button" style="text-decoration: none; display: inline-block;">Inquire for Packages</a>
+        </div>
+        
+        <div class="banquet-image" style="flex: 1; min-width: 300px;">
+            <img src="images/banquet Hall.jpg" alt="Milky Way Banquet Setup" style="border-radius: var(--border-raduis-m); box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+        </div>
+    </div>
+</section>
+<section class="function-rooms-section" id="function-rooms" style="padding: 80px 0; background: var(--light-pink-color);">
+    <h2 class="section-title">Function Rooms</h2>
+    <p style="text-align: center; max-width: 800px; margin: -50px auto 40px; color: var(--dark-color); padding: 0 20px;">
+        Depending on the size of your event, Milky Way Café has the perfect room for Corporate Affairs, Seminars, Baptismal, Birthdays, and Weddings. We offer well-appointed function rooms and exceptional value.
+    </p>
+    
+    <div class="section-content">
+        <div class="room-list" style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
+            
+            <div class="room-item" style="background: var(--white-color); border-radius: var(--border-raduis-m); overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); flex: 1; min-width: 250px; max-width: 300px; transition: 0.3s;">
+                <img src="images/aguado Room.jpg" alt="Aguado Room" style="width: 100%; height: 180px; object-fit: cover;">
+                <div style="padding: 20px;">
+                    <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.2rem;">Aguado Room</h3>
+                    <p style="color: var(--meduim-gray-color); font-size: 0.85rem; margin-bottom: 5px;"><i class="fa-solid fa-ruler-combined"></i> 680 cm x 380 cm</p>
+                    <p style="color: var(--meduim-gray-color); font-size: 0.85rem; margin-bottom: 15px;"><i class="fa-solid fa-user-group"></i> Capacity: 16 (Banquet)</p>
+                    <hr style="border: 0.5px solid #eee; margin-bottom: 15px;">
+                    <p style="font-size: 0.9rem; font-weight: bold;">Min. Food Consumption:</p>
+                    <p style="color: var(--secondary-color); font-size: 1.1rem; font-weight: bold;">₱6,000 <span style="font-size: 0.8rem; font-weight: normal; color: var(--dark-color);">/ 1st 2 hrs</span></p>
+                </div>
+            </div>
+
+            <div class="room-item" style="background: var(--white-color); border-radius: var(--border-raduis-m); overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); flex: 1; min-width: 250px; max-width: 300px; transition: 0.3s;">
+                <img src="images/San Rafael.jpg" alt="San Rafael Room" style="width: 100%; height: 180px; object-fit: cover;">
+                <div style="padding: 20px;">
+                    <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.2rem;">San Rafael</h3>
+                    <p style="color: var(--meduim-gray-color); font-size: 0.85rem; margin-bottom: 5px;"><i class="fa-solid fa-ruler-combined"></i> 680 cm x 380 cm</p>
+                    <p style="color: var(--meduim-gray-color); font-size: 0.85rem; margin-bottom: 15px;"><i class="fa-solid fa-user-group"></i> Capacity: 16 (Banquet)</p>
+                    <hr style="border: 0.5px solid #eee; margin-bottom: 15px;">
+                    <p style="font-size: 0.9rem; font-weight: bold;">Min. Food Consumption:</p>
+                    <p style="color: var(--secondary-color); font-size: 1.1rem; font-weight: bold;">₱6,000 <span style="font-size: 0.8rem; font-weight: normal; color: var(--dark-color);">/ 1st 2 hrs</span></p>
+                </div>
+            </div>
+
+            <div class="room-item" style="background: var(--white-color); border-radius: var(--border-raduis-m); overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); flex: 1; min-width: 250px; max-width: 300px; transition: 0.3s;">
+                <img src="images/mabini.jpg" alt="Mabini Room" style="width: 100%; height: 180px; object-fit: cover;">
+                <div style="padding: 20px;">
+                    <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.2rem;">Mabini</h3>
+                    <p style="color: var(--meduim-gray-color); font-size: 0.85rem; margin-bottom: 5px;"><i class="fa-solid fa-ruler-combined"></i> 980 cm x 810 cm</p>
+                    <p style="color: var(--meduim-gray-color); font-size: 0.85rem; margin-bottom: 15px;"><i class="fa-solid fa-user-group"></i> Capacity: 45 (Banquet) / 30 (U-Shape)</p>
+                    <hr style="border: 0.5px solid #eee; margin-bottom: 15px;">
+                    <p style="font-size: 0.9rem; font-weight: bold;">Min. Food Consumption:</p>
+                    <p style="color: var(--secondary-color); font-size: 1.1rem; font-weight: bold;">₱30,000 <span style="font-size: 0.8rem; font-weight: normal; color: var(--dark-color);">/ 1st 2 hrs</span></p>
+                </div>
+            </div>
+
+            <div class="room-item" style="background: var(--white-color); border-radius: var(--border-raduis-m); overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.05); flex: 1; min-width: 250px; max-width: 300px; transition: 0.3s;">
+                <img src="images/banquet Hall.jpg" alt="Banquet Hall" style="width: 100%; height: 180px; object-fit: cover;">
+                <div style="padding: 20px;">
+                    <h3 style="color: var(--primary-color); margin-bottom: 10px; font-size: 1.2rem;">Banquet Hall</h3>
+                    <p style="color: var(--meduim-gray-color); font-size: 0.85rem; margin-bottom: 5px;"><i class="fa-solid fa-ruler-combined"></i> 1280 cm x 1150 cm</p>
+                    <p style="color: var(--meduim-gray-color); font-size: 0.85rem; margin-bottom: 15px;"><i class="fa-solid fa-user-group"></i> Capacity: 100 (Banquet) / 45 (U-Shape)</p>
+                    <hr style="border: 0.5px solid #eee; margin-bottom: 15px;">
+                    <p style="font-size: 0.9rem; font-weight: bold;">Min. Food Consumption:</p>
+                    <p style="color: var(--secondary-color); font-size: 1.1rem; font-weight: bold;">₱55,000 <span style="font-size: 0.8rem; font-weight: normal; color: var(--dark-color);">/ 1st 2 hrs</span></p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+    </section>
+
+        <!--testimonials-->
+        <section class="testimonials-section" id="testimonials">
+            <h2 class="section-title">Testimonials</h2>
+            <div class="section-content">
+                <div class="slider-container swiper">
+                    <div class="slider-wrapper">
+                        <ul class="testimonials-list swiper-wrapper">
+                            <li class="testimonial swiper-slide">
+                                <img src="images/user-1.jpg" alt="User" class="user-image">
+                                <h3 class="name">Sarah Apurado</h3>
+                                <i class="feedback">"Five star"</i>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img src="images/user-2.jpg" alt="User" class="user-image">
+                                <h3 class="name">Lebron James</h3>
+                                <i class="feedback">"gusto kong mangurakot at magnakaw sa bayan"</i>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img src="images/user-3.jpg" alt="User" class="user-image">
+                                <h3 class="name">Robin robust </h3>
+                                <i class="feedback">"gusto kong mangurakot at magnakaw sa bayan"</i>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img src="images/user-4.jpg" alt="User" class="user-image">
+                                <h3 class="name">Bato delarosa</h3>
+                                <i class="feedback">"gusto kong mangurakot at magnakaw sa bayan"</i>
+                            </li>
+                            <li class="testimonial swiper-slide">
+                                <img src="images/user-5.jpg" alt="User" class="user-image">
+                                <h3 class="name">Sarah Duterte</h3>
+                                <i class="feedback">"gusto kong mangurakot at magnakaw sa bayan"</i>
+                            </li>
+                        </ul>
+
+                      <div class="swiper-pagination"></div>
+                      <div class="swiper-slide-button swiper-button-prev"></div>
+                      <div class="swiper-slide-button swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--gallery-->
+        <section class="gallery-section" id="gallery">
+            <h2 class="section-title">Gallery</h2>
+            <div class="section-content">
+                <ul class="gallery-list">
+                    <li class="gallery-item">
+                        <img src="images/gallery-1.jpg" alt="Gallery" class="gallery-image">
+                    </li>
+                    <li class="gallery-item">
+                        <img src="images/gallery-2.jpg" alt="Gallery" class="gallery-image">
+                    </li>
+                    <li class="gallery-item">
+                        <img src="images/gallery-3.jpg" alt="Gallery" class="gallery-image">
+                    </li>
+                    <li class="gallery-item">
+                        <img src="images/gallery-4.jpg" alt="Gallery" class="gallery-image">
+                    </li>
+                    <li class="gallery-item">
+                        <img src="images/gallery-5.jpg" alt="Gallery" class="gallery-image">
+                    </li>
+                    <li class="gallery-item">
+                        <img src="images/gallery-6.jpg" alt="Gallery" class="gallery-image">
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!--contacts-->
+     <section class="contact-section" id="contact" style="padding: 80px 0; background: var(--white-color);">
+    <h2 class="section-title">Location & Contact</h2>
+    <p style="text-align: center; max-width: 600px; margin: -50px auto 40px; color: var(--dark-color); padding: 0 20px;">
+        Matatagpuan kami sa puso ng Makati. Ipadala ang inyong inquiry o mag-book ng inyong susunod na private event.
+    </p>
+
+    <div class="section-content" style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: space-between; align-items: flex-start;">
+        
+        <div class="contact-details" style="flex: 1; min-width: 300px;">
+            
+            <ul class="contact-info-list" style="list-style: none; padding: 0; margin-bottom: 40px;">
+                <li class="contact-info" style="display: flex; align-items: flex-start; margin-bottom: 15px; gap: 15px;">
+                    <i class="fa-solid fa-location-crosshairs" style="color: var(--secondary-color); font-size: 1.2rem; margin-top: 5px;"></i>
+                    <div>
+                        <h4 style="color: var(--primary-color); margin-bottom: 5px; font-size: 1rem;">Address</h4>
+                        <p style="color: var(--dark-color); font-size: 0.9rem;">2nd Floor, MilkyWay Bldg., 900 Arnaiz Ave, Makati City</p>
+                    </div>
+                </li>
+                <li class="contact-info" style="display: flex; align-items: flex-start; margin-bottom: 15px; gap: 15px;">
+                    <i class="fa-regular fa-clock" style="color: var(--secondary-color); font-size: 1.2rem; margin-top: 5px;"></i>
+                    <div>
+                        <h4 style="color: var(--primary-color); margin-bottom: 5px; font-size: 1rem;">Hours</h4>
+                        <p style="color: var(--dark-color); font-size: 0.9rem;">Mon - Sun: 11:00 AM - 10:00 PM</p>
+                    </div>
+                </li>
+                <li class="contact-info" style="display: flex; align-items: flex-start; margin-bottom: 15px; gap: 15px;">
+                    <i class="fa-solid fa-phone" style="color: var(--secondary-color); font-size: 1.2rem; margin-top: 5px;"></i>
+                    <div>
+                        <h4 style="color: var(--primary-color); margin-bottom: 5px; font-size: 1rem;">Phone</h4>
+                        <p style="color: var(--dark-color); font-size: 0.9rem;">02 8843 4124 / 0966 634 5792</p>
+                    </div>
+                </li>
+            </ul>
+
+            <h3 style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.2rem;">Send us an Inquiry</h3>
+            <form action="#" class="contact-form" style="display: flex; flex-direction: column; gap: 15px;">
+                <input type="text" placeholder="Your Name" required style="padding: 12px; border: 1px solid var(--meduim-gray-color); border-radius: var(--border-raduis-s); font-family: inherit;">
+                <input type="email" placeholder="Your Email" required style="padding: 12px; border: 1px solid var(--meduim-gray-color); border-radius: var(--border-raduis-s); font-family: inherit;">
+                <textarea placeholder="Event Details / Message" rows="4" required style="padding: 12px; border: 1px solid var(--meduim-gray-color); border-radius: var(--border-raduis-s); font-family: inherit; resize: vertical;"></textarea>
+                <button type="button" onclick="alert('Inquiry sent! We will contact you soon.')" class="submit-button" style="padding: 12px; background: var(--secondary-color); color: white; border: none; border-radius: var(--border-raduis-s); font-weight: bold; cursor: pointer; transition: 0.3s;">
+                    Submit Inquiry
+                </button>
+            </form>
+
+        </div>
+
+        <div class="contact-map" style="flex: 1; min-width: 300px; border-radius: var(--border-raduis-m); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.761803517454!2d121.01777231535114!3d14.555627289831114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397c90b6a520a23%3A0xc47e335581335b!2sMilky%20Way%20Cafe!5e0!3m2!1sen!2sph!4v1655000000000!5m2!1sen!2sph" 
+                width="100%" 
+                height="530" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+
+    </div>
+</section>
+<!-- FREQUENTLY ASKED QUESTIONS (FAQ) SECTION -->
+<section class="faq-section" id="faq" style="padding: 100px 0; background: var(--light-pink-color);">
+    <div class="section-content" style="max-width: 800px; margin: 0 auto; padding: 0 20px;">
+        
+        <!-- Section Title -->
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2 class="section-title" style="font-size: 2.5rem; color: var(--primary-color); margin-bottom: 10px;">Frequently Asked Questions</h2>
+            <div style="width: 60px; height: 3px; background: var(--secondary-color); margin: 0 auto 20px;"></div>
+        </div>
+
+        <!-- Custom CSS for the Accordion (Pampaganda ng Dropdown) -->
+        <style>
+            .faq-item {
+                background: var(--white-color);
+                border-radius: var(--border-raduis-s);
+                margin-bottom: 15px;
+                box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+                overflow: hidden;
+            }
+            .faq-item summary {
+                padding: 20px;
+                font-size: 1.1rem;
+                font-weight: 600;
+                color: var(--primary-color);
+                cursor: pointer;
+                list-style: none;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            .faq-item summary::-webkit-details-marker {
+                display: none; /* Tinatanggal ang default triangle sa gilid */
+            }
+            .faq-item summary::after {
+                content: '\002B'; /* Plus sign (+) */
+                font-size: 1.5rem;
+                color: var(--secondary-color);
+                transition: transform 0.3s ease;
+            }
+            .faq-item[open] summary::after {
+                content: '\2212'; /* Minus sign (-) kapag naka-open */
+                transform: rotate(180deg);
+            }
+            .faq-content {
+                padding: 0 20px 20px;
+                color: var(--dark-color);
+                line-height: 1.6;
+                border-top: 1px solid #eee;
+                margin-top: 10px;
+                padding-top: 15px;
+            }
+        </style>
+
+        <!-- FAQ Items -->
+        <details class="faq-item">
+            <summary>Mayroon ba kayong parking space para sa mga guests?</summary>
+            <div class="faq-content">
+                Oo, mayroon kaming free basement parking para sa lahat ng aming dine-in at function room guests dito sa MilkyWay Building. May elevator access din ito direkta sa aming restaurant para sa inyong convenience.
+            </div>
+        </details>
+
+        <details class="faq-item">
+            <summary>Tumatanggap ba kayo ng walk-in para sa Function Rooms?</summary>
+            <div class="faq-content">
+                Ang aming mga function rooms ay strictly by reservation para masiguro namin ang pinakamagandang serbisyo at preparation. Maaari kayong mag-book o mag-inquire gamit ang contact form sa aming website o tumawag sa aming hotline.
+            </div>
+        </details>
+
+        <details class="faq-item">
+            <summary>Ano ang mga payment methods na tinatanggap ninyo?</summary>
+            <div class="faq-content">
+                Tumatanggap kami ng Cash, lahat ng major Credit Cards (Visa, Mastercard, JCB), at digital wallets tulad ng GCash at Maya para sa inyong dine-in at takeout orders.
+            </div>
+        </details>
+
+        <details class="faq-item">
+            <summary>Paano namin kukunin ang aming online order?</summary>
+            <div class="faq-content">
+                Maaari ninyong gamitin ang aming online order tray dito sa website. Piliin lang ang "Self Pick-up" bago mag-checkout. Pakita lang ang inyong Order ID sa aming counter pagdating sa restaurant para makuha ang inyong pagkain.
+            </div>
+        </details>
+
+    </div>
+</section>
+
+       <!-- FINAL FOOTER SECTION -->
+<footer style="background: var(--dark-color); color: var(--white-color); padding: 60px 20px 20px; text-align: center;">
+    <div style="max-width: 1000px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 30px; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 40px; margin-bottom: 20px;">
+        
+        <!-- Brand Logo / Name -->
+        <div style="flex: 1; min-width: 250px; text-align: left;">
+            <h2 style="color: var(--secondary-color); font-size: 2rem; margin-bottom: 15px;">Milky Way Cafe</h2>
+            <p style="color: #ccc; font-size: 0.9rem; line-height: 1.6;">Serving authentic Kapampangan comfort food and nostalgic experiences in the heart of Makati since 1962.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div style="flex: 1; min-width: 200px; text-align: left;">
+            <h3 style="font-size: 1.2rem; margin-bottom: 15px; color: var(--white-color);">Quick Links</h3>
+            <ul style="list-style: none; padding: 0; line-height: 2;">
+                <li><a href="#menu" style="color: #ccc; text-decoration: none; transition: 0.3s;">Cafe Ala Carte</a></li>
+                <li><a href="#banquet" style="color: #ccc; text-decoration: none; transition: 0.3s;">Banquet Hall Menu</a></li>
+                <li><a href="#function-rooms" style="color: #ccc; text-decoration: none; transition: 0.3s;">Function Rooms</a></li>
+            </ul>
+        </div>
+
+        <!-- Social Media -->
+        <div style="flex: 1; min-width: 200px; text-align: left;">
+            <h3 style="font-size: 1.2rem; margin-bottom: 15px; color: var(--white-color);">Follow Us</h3>
+            <div style="display: flex; gap: 15px;">
+                <a href="#" style="color: #ccc; font-size: 1.5rem; transition: color 0.3s;"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" style="color: #ccc; font-size: 1.5rem; transition: color 0.3s;"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Copyright -->
+    <p style="color: #888; font-size: 0.85rem;">&copy; 2026 Milky Way Cafe Makati. All rights reserved. | Developed for Project Presentation</p>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="1.js"></script>
+</body>
+</html>
